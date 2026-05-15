@@ -58,52 +58,52 @@
 
       /* ─── CUSTOM CURSOR ─── */
       #cursor,
-#cursor-dot {
-  position: fixed;
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 9999;
-  transition: transform 0.15s ease;
-}
+      #cursor-dot {
+        position: fixed;
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 9999;
+        transition: transform 0.15s ease;
+      }
 
-/* Main Cursor Ring */
-#cursor {
-  width: 20px;          /* reduced from 36px */
-  height: 20px;         /* reduced from 36px */
-  border: 1.5px solid var(--cyan);
-  top: -10px;
-  left: -10px;
-  transition:
-    width 0.25s,
-    height 0.25s,
-    background 0.25s,
-    top 0.05s linear,
-    left 0.05s linear;
-}
+      /* Main Cursor Ring */
+      #cursor {
+        width: 20px; /* reduced from 36px */
+        height: 20px; /* reduced from 36px */
+        border: 1.5px solid var(--cyan);
+        top: -10px;
+        left: -10px;
+        transition:
+          width 0.25s,
+          height 0.25s,
+          background 0.25s,
+          top 0.05s linear,
+          left 0.05s linear;
+      }
 
-/* Small Dot */
-#cursor-dot {
-  width: 4px;           /* reduced from 6px */
-  height: 4px;
-  background: var(--cyan);
-  top: -2px;
-  left: -2px;
-  transition:
-    top 0.02s linear,
-    left 0.02s linear;
-}
+      /* Small Dot */
+      #cursor-dot {
+        width: 4px; /* reduced from 6px */
+        height: 4px;
+        background: var(--cyan);
+        top: -2px;
+        left: -2px;
+        transition:
+          top 0.02s linear,
+          left 0.02s linear;
+      }
 
-body:hover #cursor {
-  opacity: 1;
-}
+      body:hover #cursor {
+        opacity: 1;
+      }
 
-/* Hover Effect */
-a:hover ~ #cursor,
-button:hover ~ #cursor {
-  width: 32px;          /* reduced from 54px */
-  height: 32px;
-  background: rgba(0, 200, 255, 0.08);
-}
+      /* Hover Effect */
+      a:hover ~ #cursor,
+      button:hover ~ #cursor {
+        width: 32px; /* reduced from 54px */
+        height: 32px;
+        background: rgba(0, 200, 255, 0.08);
+      }
 
       /* ─── LOADER ─── */
       #loader {
